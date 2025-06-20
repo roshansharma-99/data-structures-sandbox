@@ -1,0 +1,10 @@
+// Prose: Implemented a basic Bubble Sort algorithm to understand swapping indexes in arrays.
+
+if (arr[i] > arr[i+1]) {
+  let temp = arr[i];
+  arr[i] = arr[i+1];
+  arr[i+1] = temp;
+}
+
+// Commit Activity Logs:
+// - [2025-06-20T12:19:09.866Z] feat: added bubble sort swapping utility [update 1]
