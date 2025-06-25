@@ -8,3 +8,4 @@ if (arr[i] > arr[i+1]) {
 
 // Commit Activity Logs:
 // - [2025-06-20T12:19:09.866Z] feat: added bubble sort swapping utility [update 1]
+// - [2025-06-25T01:43:45.801Z] style: adjusted canvas visualizer dimensions [update 2]
