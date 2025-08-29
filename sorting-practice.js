@@ -18,3 +18,4 @@ if (arr[i] > arr[i+1]) {
 // - [2025-08-04T11:24:39.923Z] docs: defined interface user profiles [update 9]
 // - [2025-08-09T03:45:30.571Z] feat: added bubble sort swapping utility [update 10]
 // - [2025-08-22T08:21:16.311Z] style: adjusted canvas visualizer dimensions [update 11]
+// - [2025-08-29T05:48:47.427Z] chore: integrated API configuration details [update 12]
