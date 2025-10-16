@@ -26,3 +26,4 @@ if (arr[i] > arr[i+1]) {
 // - [2025-09-26T18:24:16.107Z] test: verified async fetch response blocks [update 17]
 // - [2025-10-03T21:00:36.872Z] docs: defined interface user profiles [update 18]
 // - [2025-10-07T17:49:42.252Z] feat: added bubble sort swapping utility [update 19]
+// - [2025-10-16T19:11:19.908Z] style: adjusted canvas visualizer dimensions [update 20]
