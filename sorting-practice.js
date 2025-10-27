@@ -28,3 +28,4 @@ if (arr[i] > arr[i+1]) {
 // - [2025-10-07T17:49:42.252Z] feat: added bubble sort swapping utility [update 19]
 // - [2025-10-16T19:11:19.908Z] style: adjusted canvas visualizer dimensions [update 20]
 // - [2025-10-21T21:51:38.874Z] chore: integrated API configuration details [update 21]
+// - [2025-10-27T01:29:08.934Z] docs: updated learning notes and progress log [update 22]
