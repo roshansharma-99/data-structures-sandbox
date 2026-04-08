@@ -58,3 +58,4 @@ if (arr[i] > arr[i+1]) {
 // - [2026-03-15T09:19:40.626Z] docs: updated learning notes and progress log [update 49]
 // - [2026-03-23T20:56:03.497Z] refactor: optimized rendering logic [update 50]
 // - [2026-04-03T07:19:22.550Z] feat: implemented data fetch loop [update 51]
+// - [2026-04-08T06:20:57.811Z] docs: added practice component file layout [update 52]
